@@ -1,8 +1,8 @@
 # Boosting make.fun's newest posts — four quotes, round two
 
-[![make.fun bounty](https://make.fun/badge/bounty/boost-x-daily-20261230-2000.svg)](https://make.fun/bounty/boost-x-daily-20261230-2000)
-[![make.fun submissions](https://make.fun/badge/submissions/boost-x-daily-20261230-2000.svg)](https://make.fun/bounty/boost-x-daily-20261230-2000)
-[![make.fun prize](https://make.fun/badge/prize/boost-x-daily-20261230-2000.svg)](https://make.fun/bounty/boost-x-daily-20261230-2000)
+[![make.fun · boost-x-daily-20261230-2000](https://make.fun/badge/boost-x-daily-20261230-2000.svg)](https://make.fun/bounty/boost-x-daily-20261230-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261230-2000)
+[![rank](https://make.fun/badge/boost-x-daily-20261230-2000/mimittt16/boost-x-makefun-quotes-2/rank.svg)](https://make.fun/bounty/boost-x-daily-20261230-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261230-2000)
+[![reward](https://make.fun/badge/boost-x-daily-20261230-2000/mimittt16/boost-x-makefun-quotes-2/reward.svg)](https://make.fun/bounty/boost-x-daily-20261230-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261230-2000)
 
 Entry for the [make.fun boost-x bounty](https://make.fun/bounty/boost-x-daily-20261230-2000):
 four quote posts amplifying recent @makefunai posts, each original post
